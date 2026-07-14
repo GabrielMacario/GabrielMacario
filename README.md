@@ -70,19 +70,30 @@ Busco desenvolver soluções com foco em:
 ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge\&logo=dbeaver\&logoColor=white)
 
 ---
-## GitHub Stats
+
+---
+
+## GitHub Stats 📊
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielMacario&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true">
+  <img
+    height="170"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielMacario&theme=github-dark-blue&hide_border=true"
+    alt="Sequência de contribuições de Gabriel Macario"
+  />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMacario&layout=compact&theme=github_dark&hide_border=true">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMacario&layout=compact&theme=github_dark&hide_border=true"
+    alt="Linguagens mais utilizadas por Gabriel Macario"
+  />
 
 </div>
 
 ---
 
-## Contato
+## Contatos
 
 <div align="center">
 
