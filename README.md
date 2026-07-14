@@ -83,12 +83,6 @@ Busco desenvolver soluções com foco em:
     alt="Sequência de contribuições de Gabriel Macario"
   />
 
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMacario&layout=compact&theme=github_dark&hide_border=true"
-    alt="Linguagens mais utilizadas por Gabriel Macario"
-  />
-
 </div>
 
 ---
