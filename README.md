@@ -2,7 +2,7 @@
 
 ## Desenvolvedor Full Stack
 
-Sou **Desenvolvedor Full Stack** com mais de **5 anos de experiência** na construção, manutenção e evolução de aplicações web.
+Sou **Desenvolvedor Full Stack** com mais de **5 anos de experiência** na construção, manutenção e evolução de aplicações.
 
 Atuo no desenvolvimento de soluções completas, desde a criação de APIs, integrações e processamento de dados no **Back-End** até a implementação de interfaces modernas e funcionais no **Front-End**.
 
