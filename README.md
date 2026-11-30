@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/gabrielmacario/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:moreirag1212@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://mintcream-hare-480652.hostingersite.com"><img src="https://img.shields.io/badge/Portfólio-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://wa.me/5511955519019"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"></a>
+  <a href="https://wa.me/5511991242314"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"></a>
 </p>
 
 ---
@@ -79,9 +79,14 @@ const gabriel = {
 ### GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GabrielMacario&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMacario&layout=compact&langs_count=6&hide_border=true&theme=github_dark" alt="Top languages" />
+  <img height="180" src="https://raw.githubusercontent.com/GabrielMacario/GabrielMacario/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Perfil e contribuições" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GabrielMacario&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Contribuições" />
+  <img height="180" src="https://raw.githubusercontent.com/GabrielMacario/GabrielMacario/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img height="180" src="https://raw.githubusercontent.com/GabrielMacario/GabrielMacario/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Linguagens mais usadas" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielMacario/GabrielMacario/output/github-snake-dark.svg" />
+  <img alt="Snake das contribuições" src="https://raw.githubusercontent.com/GabrielMacario/GabrielMacario/output/github-snake.svg" />
+</picture>
