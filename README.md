@@ -32,7 +32,6 @@ const gabriel = {
 - ⚡ Performance de serviços e queries no PostgreSQL, consumo de memória e pool de conexões
 - ☁️ Rotinas serverless e assíncronas (AWS Lambda, filas, crons) para processamento em lote
 - 🔒 Correção de vulnerabilidades e code review com foco em segurança
-- 🤖 Desenvolvimento assistido por IA (Claude Code, Cursor) no fluxo diário
 
 ---
 
