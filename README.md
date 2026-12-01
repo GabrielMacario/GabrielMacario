@@ -12,7 +12,7 @@
 
 ### Sobre mim
 
-Desenvolvedor **full stack** em TypeScript, com mais profundidade no backend: APIs, integrações com sistemas externos e serviços em produção em Node.js, e interfaces em Vue.js. Hoje atuo em uma fintech.
+Desenvolvedor **full stack**, do back-end à interface: APIs, integrações com sistemas externos, dados, cloud e as telas que consomem tudo isso. Hoje atuo em uma fintech.
 
 ```ts
 const gabriel = {
