@@ -16,7 +16,7 @@ Desenvolvedor **full stack**, do back-end à interface: APIs, integrações com 
 
 ```ts
 const gabriel = {
-  role: "Software Engineer — Full Stack",
+  role: "Software Engineer, Full Stack",
   focus: ["APIs REST", "Integrações", "Sistemas distribuídos", "Performance"],
   stack: ["Node.js", "TypeScript", "NestJS", "PostgreSQL", "Vue.js", "Python"],
   cloud: ["AWS", "Huawei Cloud", "Azure DevOps", "Docker", "Kubernetes"],
