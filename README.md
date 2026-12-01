@@ -1,5 +1,5 @@
 <h1 align="center">Gabriel Macario</h1>
-<p align="center"><b>Software Engineer · Backend</b><br>Node.js · TypeScript · NestJS · PostgreSQL · Cloud</p>
+<p align="center"><b>Software Engineer · Full Stack</b><br>Node.js · TypeScript · NestJS · Vue.js · PostgreSQL · Cloud</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabrielmacario/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
@@ -12,11 +12,11 @@
 
 ### Sobre mim
 
-Desenvolvedor backend em uma **fintech de crédito consignado privado**, construindo APIs, integrações com órgãos governamentais, birôs de crédito e parceiros, e os serviços que sustentam a jornada de contratação de ponta a ponta.
+Desenvolvedor **full stack** em TypeScript, com mais profundidade no backend: APIs, integrações com sistemas externos e serviços em produção em Node.js, e interfaces em Vue.js. Hoje atuo em uma fintech.
 
 ```ts
 const gabriel = {
-  role: "Software Engineer — Backend",
+  role: "Software Engineer — Full Stack",
   focus: ["APIs REST", "Integrações", "Sistemas distribuídos", "Performance"],
   stack: ["Node.js", "TypeScript", "NestJS", "PostgreSQL", "Vue.js", "Python"],
   cloud: ["AWS", "Huawei Cloud", "Azure DevOps", "Docker", "Kubernetes"],
@@ -27,7 +27,7 @@ const gabriel = {
 ```
 
 #### No dia a dia
-- 🔧 Features de ponta a ponta em times ágeis, do refinamento ao deploy em produção
+- 🔧 Features de ponta a ponta, da API à tela, em times ágeis, do refinamento ao deploy
 - 🔌 APIs REST e integrações com serviços externos (governo, birôs de crédito, parceiros B2B)
 - ⚡ Performance de serviços e queries no PostgreSQL, consumo de memória e pool de conexões
 - ☁️ Rotinas serverless e assíncronas (AWS Lambda, filas, crons) para processamento em lote
